@@ -31,9 +31,8 @@ I'm **Arnab Bhanja Deo**, a Computer Science & Engineering (AI & ML) undergradua
 - 👯 **I’m looking to collaborate on:** Open-source **Python** libraries, applied **Generative AI** tools, fraud/risk analytics models, and data engineering projects.
 - 🤔 **I’m looking for help with:** Large-scale cloud data warehouse optimization and production MLOps best practices.
 - 💬 **Ask me about:** **Python** ecosystems, **Machine Learning** modeling & evaluation, **Prompt Engineering**, **FastAPI** backends, and **Power BI** storytelling.
-- 📫 **How to reach me:** Connect with me right here on GitHub ([@arnabdeo2003](https://github.com/arnabdeo2003)) or search **Arnab Bhanja Deo** on LinkedIn.
+- 📫 **How to reach me:** Connect with me right here on GitHub ([@arnabdeo2003](https://github.com/arnabdeo2003)) or search **ArnabDeo** on LinkedIn.
 - 😄 **Pronouns:** He / Him
-- ⚡ **Fun fact:** Beyond code and data models, I lead photography & visual storytelling at the SOA Photography Club, play acoustic guitar, and never miss a Scuderia Ferrari F1 race weekend.
 
 ---
 
